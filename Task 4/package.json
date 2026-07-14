@@ -1,0 +1,19 @@
+{
+  "name": "smart-student-registration",
+  "version": "1.0.0",
+  "description": "Task 4 - Advanced Form Validation",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "author": "Soundarya N R",
+  "license": "ISC",
+  "dependencies": {
+    "ejs": "^3.1.10",
+    "express": "^4.19.2"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.4"
+  }
+}

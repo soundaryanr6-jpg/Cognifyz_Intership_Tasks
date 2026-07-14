@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>College Academic Portal - Register</title>
+
+<link rel="stylesheet" href="/style.css">
+
+</head>
+
+<body>
+
+<div class="navbar">
+    <h2>🎓 College Academic Portal</h2>
+
+    <div>
+        <a href="/login">Login</a>
+        <a href="/register">Register</a>
+    </div>
+</div>
+
+<div class="container">
+
+<h2>Create Account</h2>
+
+<form action="/register" method="POST">
+
+<input type="text"
+name="name"
+placeholder="Full Name"
+required>
+
+<input type="text"
+name="usn"
+placeholder="USN"
+required>
+
+<input type="text"
+name="department"
+placeholder="Department (ECE, CSE...)"
+required>
+
+<input type="number"
+name="semester"
+placeholder="Semester"
+min="1"
+max="8"
+required>
+
+<input type="email"
+name="email"
+placeholder="Email Address"
+required>
+
+<input type="password"
+name="password"
+placeholder="Password"
+required>
+
+<select name="role" required>
+
+<option value="">Select Role</option>
+
+<option value="student">Student</option>
+
+<option value="teacher">Teacher</option>
+
+</select>
+
+<button type="submit">
+Register
+</button>
+
+</form>
+
+<br>
+
+<p style="text-align:center;">
+Already have an account?
+<a href="/login">Login Here</a>
+</p>
+
+</div>
+
+</body>
+</html>

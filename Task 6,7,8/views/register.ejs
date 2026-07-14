@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<title>College Academic Portal</title>
+
+<link rel="stylesheet" href="/style.css">
+
+</head>
+
+<body>
+
+<div class="container">
+
+<div class="left">
+
+<h1>🎓 College Academic Portal</h1>
+
+<p>
+Empowering Students & Teachers Through Smart Digital Learning
+</p>
+
+<div class="features">
+
+<div class="feature">
+<h3>👨‍🎓 Student Portal</h3>
+<p>Attendance • Assignments • Results</p>
+</div>
+
+<div class="feature">
+<h3>👩‍🏫 Teacher Portal</h3>
+<p>Upload Assignments • Evaluate Students</p>
+</div>
+
+<div class="feature">
+<h3>🔒 Secure Authentication</h3>
+<p>Protected Login using MySQL Database</p>
+</div>
+
+<div class="feature">
+<h3>📚 Academic Management</h3>
+<p>One Platform for Complete College Activities</p>
+</div>
+
+</div>
+
+</div>
+
+<div class="right">
+
+<h2>Create Account</h2>
+
+<form action="/register" method="POST">
+
+<input type="text" name="name" placeholder="Full Name" required>
+
+<input type="email" name="email" placeholder="Email Address" required>
+
+<input type="password" name="password" placeholder="Password" required>
+
+<select name="role">
+
+<option value="student">Student</option>
+
+<option value="teacher">Teacher</option>
+
+</select>
+
+<button type="submit">
+Register
+</button>
+
+</form>
+
+<div class="login">
+Already have an account?
+<a href="/login">Login</a>
+</div>
+
+</div>
+
+</div>
+
+</body>
+</html>

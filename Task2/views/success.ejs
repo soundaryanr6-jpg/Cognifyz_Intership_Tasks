@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Registration Successful</title>
+    <style>
+        body{
+            font-family:Arial,sans-serif;
+            background:linear-gradient(135deg,#6a11cb,#2575fc);
+            display:flex;
+            justify-content:center;
+            align-items:center;
+            height:100vh;
+            margin:0;
+        }
+
+        .card{
+            background:white;
+            padding:30px;
+            border-radius:15px;
+            width:450px;
+            text-align:center;
+            box-shadow:0 10px 25px rgba(0,0,0,.3);
+        }
+
+        h1{
+            color:green;
+        }
+
+        p{
+            font-size:18px;
+        }
+
+        a{
+            display:inline-block;
+            margin-top:20px;
+            padding:10px 20px;
+            background:#2575fc;
+            color:white;
+            text-decoration:none;
+            border-radius:8px;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="card">
+
+<h1>🎉 Registration Successful!</h1>
+
+<p><strong>Name:</strong> <%= user.fullname %></p>
+
+<p><strong>Email:</strong> <%= user.email %></p>
+
+<p><strong>Phone:</strong> <%= user.phone %></p>
+
+<p><strong>College:</strong> <%= user.college %></p>
+
+<a href="/">Register Another Student</a>
+
+</div>
+
+</body>
+</html>
